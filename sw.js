@@ -1,6 +1,6 @@
 // يحفظ ملفات التطبيق ليعمل دون إنترنت. لا علاقة له ببيانات السيارة
 // غيّر رقم الإصدار مع كل تحديث للملفات
-const CACHE = 'my-charger-3';
+const CACHE = 'my-charger-4';
 const FILES = ['./', 'index.html', 'app.css', 'logic.js', 'store.js', 'app.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
